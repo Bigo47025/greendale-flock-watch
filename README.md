@@ -1,31 +1,28 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Greendale Flock Watch banner" width="100%">
+<a href="https://bigo47025.github.io/greendale-flock-watch/"><img src="docs/hero.png" alt="Greendale Flock Watch screenshot" width="100%"></a>
 
-[![Pages](https://img.shields.io/badge/Live_map-GitHub_Pages-1d4e6b?style=flat-square)](https://bigo47025.github.io/greendale-flock-watch/)
-[![Data](https://img.shields.io/badge/Map_data-OpenStreetMap_ODbL-7ebc6f?style=flat-square)](https://www.openstreetmap.org/copyright)
-[![License](https://img.shields.io/badge/Code-MIT-lightgrey?style=flat-square)](LICENSE)
+# Greendale Flock Watch
 
-**Community-maintained, not affiliated with Flock Safety or the City of Greendale.**
+**A neutral, sourced map and timeline of license plate reader cameras, plus a public records request template.**
+
+<a href="https://bigo47025.github.io/greendale-flock-watch/"><img alt="Live demo" src="https://img.shields.io/badge/Live_demo-open-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+<img alt="Leaflet" src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white">
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-3fb950?style=for-the-badge"></a>
+
+### [Open the live site →](https://bigo47025.github.io/greendale-flock-watch/)
 
 </div>
+
+**Community-maintained, not affiliated with Flock Safety or the City of Greendale.**
 
 A neutral, sourced look at license plate reader cameras around **Greendale, Indiana** (Dearborn County): what they are, what is publicly known locally, where volunteers have mapped them, and how any resident can ask for public records about them.
 
 Every factual claim below links to a public source. If something cannot be sourced, it is not here.
 
 **[Open the live map](https://bigo47025.github.io/greendale-flock-watch/)**
-
-## Contents
-
-- [What are Flock cameras?](#what-are-flock-cameras)
-- [What is known locally](#what-is-known-locally)
-- [Timeline](#timeline)
-- [The map](#the-map)
-- [Update the map](#update-the-map)
-- [Ask for public records](#ask-for-public-records)
-- [Scope and editorial rules](#scope-and-editorial-rules)
-- [Sources and licenses](#sources-and-licenses)
 
 ## What are Flock cameras?
 
@@ -122,7 +119,7 @@ Indiana's Access to Public Records Act (APRA, [IC 5-14-3](https://iga.in.gov/ic/
 - If you are denied or get no response after the deadline, you can file a formal complaint with the **Indiana Public Access Counselor** on State Form 49407, **within 30 days** of the denial. Complaints filed before the response deadline passes are returned. ([PAC complaint guide](https://www.in.gov/pac/files/Formal-Complaint-Guide.pdf) · [PAC formal complaints](https://www.in.gov/pac/formal-complaints/))
 - Agencies may redact parts of records. It is reasonable to ask for the specific legal basis for each redaction. ([Have I Been Flocked](https://haveibeenflocked.com/about/audit-logs))
 
-A fill-in-the-blank letter is in **[records-request-template.md](records-request-template.md)**. This is general information, not legal advice.
+A fill-in-the-blank letter is in **[docs/records-request-template.md](docs/records-request-template.md)**. This is general information, not legal advice.
 
 ## Scope and editorial rules
 
@@ -132,9 +129,58 @@ A fill-in-the-blank letter is in **[records-request-template.md](records-request
 - **No private data.** No license plates, no home addresses, and no personal details of anyone.
 - **Both views.** Where a source offers a claim in favor of or against the cameras, the opposing view is noted when a source for it exists.
 
-## Sources and licenses
+## Tech
+
+- JavaScript
+- Leaflet
+- Python
+- OpenStreetMap
+- No build step, no framework, no server: static files on GitHub Pages
+
+## Run locally
+
+```sh
+git clone https://github.com/Bigo47025/greendale-flock-watch.git
+cd greendale-flock-watch
+python3 -m http.server 8000   # then open http://localhost:8000
+```
+
+## Project structure
+
+```text
+greendale-flock-watch/
+├── assets/
+│   ├── css/  # styles
+│   │   └── styles.css
+│   ├── img/  # icons and images
+│   │   ├── banner.svg
+│   │   └── icon.svg
+│   └── js/  # app code
+│       └── app.js
+├── data/  # data files the app reads
+│   ├── cameras.csv
+│   └── cameras.geojson
+├── docs/
+│   ├── hero.png  # README hero image
+│   ├── records-request-template.md
+│   └── social-preview.png  # 1280×640 link preview image
+├── scripts/
+│   ├── csv_to_geojson.py
+│   └── fetch_osm_cameras.py
+├── index.html  # the page (GitHub Pages serves it from the repo root)
+├── LICENSE  # MIT
+└── README.md
+```
+
+## Credits and sources
+
+### Sources and licenses
 
 - Code in this repository: [MIT License](LICENSE).
 - Camera points: © OpenStreetMap contributors, [ODbL](https://opendatacommons.org/licenses/odbl/). Anything derived from them must keep that credit.
 - Written content is original, with facts linked to the sources above.
 - Flock Safety is a trademark of its owner. This project is independent: **community-maintained, not affiliated with Flock Safety or the City of Greendale.**
+
+## License
+
+Released under the [MIT License](LICENSE).
