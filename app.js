@@ -10,6 +10,9 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
 
 const isFlock = (props) => (props.vendor || "").toLowerCase().includes("flock");
 
+// OpenStreetMap values are typed by volunteers, so escape them before showing.
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
 function popupHtml(p) {
   const rows = [
     ["Vendor", p.vendor || "unknown"],
@@ -17,9 +20,9 @@ function popupHtml(p) {
     ["Facing (degrees)", p.direction || "not listed"],
     ["Last edited in OSM", p.last_edited || "unknown"],
   ];
-  const body = rows.map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join("");
+  const body = rows.map(([k, v]) => `<tr><th>${k}</th><td>${esc(v)}</td></tr>`).join("");
   return `<table class="pop">${body}</table>
-    <a href="${p.osm_url}" target="_blank" rel="noopener">View OpenStreetMap record</a>`;
+    <a href="${esc(p.osm_url)}" target="_blank" rel="noopener">View OpenStreetMap record</a>`;
 }
 
 let layer;
