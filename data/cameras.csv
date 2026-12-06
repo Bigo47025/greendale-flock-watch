@@ -1,0 +1,41 @@
+osm_id,lat,lon,vendor,operator,kind,zone,direction,last_edited,osm_url
+12699283813,39.122884,-84.8410632,Flock Safety,,"public, outdoor, traffic","traffic, building, traffic",87,2026-06-17,https://www.openstreetmap.org/node/12699283813
+12699283814,39.1248697,-84.8457014,Flock Safety,,"public, outdoot, traffic","town, traffic, building",15,2025-11-26,https://www.openstreetmap.org/node/12699283814
+12699283815,39.1243224,-84.847219,Flock Safety,,"public, outdoor, traffic","town, traffic, building",270,2025-11-26,https://www.openstreetmap.org/node/12699283815
+12699283816,39.1231824,-84.8481033,Flock Safety,,public,traffic,194,2026-06-17,https://www.openstreetmap.org/node/12699283816
+13164477707,39.0693994,-84.8941305,Flock Safety,,traffic,traffic,165,2025-09-23,https://www.openstreetmap.org/node/13164477707
+13164477708,39.0643748,-84.8957613,Flock Safety,,traffic,traffic,350,2025-09-23,https://www.openstreetmap.org/node/13164477708
+13164477709,39.0843265,-84.8800643,Flock Safety,Lowe's,traffic,traffic,80,2025-09-23,https://www.openstreetmap.org/node/13164477709
+13164477710,39.0849514,-84.8793022,Flock Safety,Lowe's,private,traffic,225,2025-09-23,https://www.openstreetmap.org/node/13164477710
+13164477711,39.0845832,-84.8787464,Flock Safety,Lowe's,private,traffic,205,2025-09-23,https://www.openstreetmap.org/node/13164477711
+13164477712,39.0833363,-84.8798924,Flock Safety,Lowe's,private,traffic,15,2025-09-23,https://www.openstreetmap.org/node/13164477712
+13284288884,39.1491751,-84.8205411,Flock Safety,,,,250,2025-11-06,https://www.openstreetmap.org/node/13284288884
+13284360454,39.1582467,-84.8211719,Flock Safety,,,,160,2025-11-06,https://www.openstreetmap.org/node/13284360454
+13334950757,39.0998104,-84.8512362,Axis Communications,,,,130;220;290,2025-12-22,https://www.openstreetmap.org/node/13334950757
+13334967533,39.1039958,-84.8498932,unknown,,,,150,2025-11-27,https://www.openstreetmap.org/node/13334967533
+13335005357,39.0810773,-84.8841627,unknown,,,,185,2025-11-27,https://www.openstreetmap.org/node/13335005357
+13335013103,39.0811771,-84.8835706,unknown,,,,10,2025-11-27,https://www.openstreetmap.org/node/13335013103
+13396117368,39.1001483,-84.8510632,Axis Communications,,,,5;230,2025-12-22,https://www.openstreetmap.org/node/13396117368
+13396125523,39.1045853,-84.8499744,Axis Communications,,,,30;145;75;30,2025-12-22,https://www.openstreetmap.org/node/13396125523
+13396164124,39.0968523,-84.8535622,Axis Communications,,,,355;30,2025-12-22,https://www.openstreetmap.org/node/13396164124
+13396164125,39.0970843,-84.8535801,Axis Communications,,,,270;305;5;65;100,2025-12-22,https://www.openstreetmap.org/node/13396164125
+13396212823,39.096224,-84.8572087,Axis Communications,,,,160;10;55;100;320,2025-12-22,https://www.openstreetmap.org/node/13396212823
+13396243418,39.0969363,-84.8593069,Axis Communications,,,,260;305;355;40;100;,2025-12-22,https://www.openstreetmap.org/node/13396243418
+13396298722,39.0940707,-84.8663914,Axis Communications,,,,275;320;10;45,2025-12-22,https://www.openstreetmap.org/node/13396298722
+13396298723,39.0939424,-84.8669393,Axis Communications,,,,290;40,2025-12-22,https://www.openstreetmap.org/node/13396298723
+13396408138,39.0919148,-84.871968,Axis Communications,,,,210;170,2025-12-23,https://www.openstreetmap.org/node/13396408138
+13396441002,39.0913607,-84.8719872,Axis Communications,,,,355;35,2025-12-23,https://www.openstreetmap.org/node/13396441002
+13398084301,39.1445636,-84.85697,Flock Safety,,public,traffic,112,2025-12-23,https://www.openstreetmap.org/node/13398084301
+13398085601,39.1445573,-84.8569704,Flock Safety,,public,traffic,116,2025-12-23,https://www.openstreetmap.org/node/13398085601
+13440101601,39.1492925,-84.821527,Flock Safety,,public,traffic,236,2026-01-08,https://www.openstreetmap.org/node/13440101601
+13457151695,39.081007,-84.8842595,Flock Safety,,,,195,2026-01-15,https://www.openstreetmap.org/node/13457151695
+13457151696,39.0803229,-84.8846834,Flock Safety,,,,10,2026-01-15,https://www.openstreetmap.org/node/13457151696
+13459549901,39.1548261,-84.8567648,Flock Safety,,public,traffic,23,2026-01-16,https://www.openstreetmap.org/node/13459549901
+13459550201,39.1549169,-84.8566897,Flock Safety,,public,traffic,217,2026-01-16,https://www.openstreetmap.org/node/13459550201
+13733117101,39.1229621,-84.8536264,Flock Safety,,public,traffic,189,2026-05-16,https://www.openstreetmap.org/node/13733117101
+13733118801,39.1014947,-84.8623554,Flock Safety,,public,traffic,306,2026-04-15,https://www.openstreetmap.org/node/13733118801
+14060408401,39.1579838,-84.8225352,Flock Safety,,public,traffic,52,2026-07-30,https://www.openstreetmap.org/node/14060408401
+14115776501,39.0963177,-84.8180113,Leonardo,,public,traffic,245,2026-08-23,https://www.openstreetmap.org/node/14115776501
+14121677901,39.1027795,-84.8476485,Flock Safety,,public,traffic,315,2026-08-25,https://www.openstreetmap.org/node/14121677901
+14124071501,39.0980785,-84.8650521,Flock Safety,,public,traffic,133,2026-08-26,https://www.openstreetmap.org/node/14124071501
+14143089101,39.098377,-84.8772578,Flock Safety,,public,traffic,345;179,2026-09-02,https://www.openstreetmap.org/node/14143089101

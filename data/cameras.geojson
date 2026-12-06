@@ -1,0 +1,733 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8410632,
+     39.122884
+    ]
+   },
+   "properties": {
+    "osm_id": "12699283813",
+    "vendor": "Flock Safety",
+    "kind": "public, outdoor, traffic",
+    "zone": "traffic, building, traffic",
+    "direction": "87",
+    "last_edited": "2026-06-17",
+    "osm_url": "https://www.openstreetmap.org/node/12699283813"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8457014,
+     39.1248697
+    ]
+   },
+   "properties": {
+    "osm_id": "12699283814",
+    "vendor": "Flock Safety",
+    "kind": "public, outdoot, traffic",
+    "zone": "town, traffic, building",
+    "direction": "15",
+    "last_edited": "2025-11-26",
+    "osm_url": "https://www.openstreetmap.org/node/12699283814"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.847219,
+     39.1243224
+    ]
+   },
+   "properties": {
+    "osm_id": "12699283815",
+    "vendor": "Flock Safety",
+    "kind": "public, outdoor, traffic",
+    "zone": "town, traffic, building",
+    "direction": "270",
+    "last_edited": "2025-11-26",
+    "osm_url": "https://www.openstreetmap.org/node/12699283815"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8481033,
+     39.1231824
+    ]
+   },
+   "properties": {
+    "osm_id": "12699283816",
+    "vendor": "Flock Safety",
+    "kind": "public",
+    "zone": "traffic",
+    "direction": "194",
+    "last_edited": "2026-06-17",
+    "osm_url": "https://www.openstreetmap.org/node/12699283816"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8941305,
+     39.0693994
+    ]
+   },
+   "properties": {
+    "osm_id": "13164477707",
+    "vendor": "Flock Safety",
+    "kind": "traffic",
+    "zone": "traffic",
+    "direction": "165",
+    "last_edited": "2025-09-23",
+    "osm_url": "https://www.openstreetmap.org/node/13164477707"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8957613,
+     39.0643748
+    ]
+   },
+   "properties": {
+    "osm_id": "13164477708",
+    "vendor": "Flock Safety",
+    "kind": "traffic",
+    "zone": "traffic",
+    "direction": "350",
+    "last_edited": "2025-09-23",
+    "osm_url": "https://www.openstreetmap.org/node/13164477708"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8800643,
+     39.0843265
+    ]
+   },
+   "properties": {
+    "osm_id": "13164477709",
+    "vendor": "Flock Safety",
+    "operator": "Lowe's",
+    "kind": "traffic",
+    "zone": "traffic",
+    "direction": "80",
+    "last_edited": "2025-09-23",
+    "osm_url": "https://www.openstreetmap.org/node/13164477709"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8793022,
+     39.0849514
+    ]
+   },
+   "properties": {
+    "osm_id": "13164477710",
+    "vendor": "Flock Safety",
+    "operator": "Lowe's",
+    "kind": "private",
+    "zone": "traffic",
+    "direction": "225",
+    "last_edited": "2025-09-23",
+    "osm_url": "https://www.openstreetmap.org/node/13164477710"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8787464,
+     39.0845832
+    ]
+   },
+   "properties": {
+    "osm_id": "13164477711",
+    "vendor": "Flock Safety",
+    "operator": "Lowe's",
+    "kind": "private",
+    "zone": "traffic",
+    "direction": "205",
+    "last_edited": "2025-09-23",
+    "osm_url": "https://www.openstreetmap.org/node/13164477711"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8798924,
+     39.0833363
+    ]
+   },
+   "properties": {
+    "osm_id": "13164477712",
+    "vendor": "Flock Safety",
+    "operator": "Lowe's",
+    "kind": "private",
+    "zone": "traffic",
+    "direction": "15",
+    "last_edited": "2025-09-23",
+    "osm_url": "https://www.openstreetmap.org/node/13164477712"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8205411,
+     39.1491751
+    ]
+   },
+   "properties": {
+    "osm_id": "13284288884",
+    "vendor": "Flock Safety",
+    "direction": "250",
+    "last_edited": "2025-11-06",
+    "osm_url": "https://www.openstreetmap.org/node/13284288884"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8211719,
+     39.1582467
+    ]
+   },
+   "properties": {
+    "osm_id": "13284360454",
+    "vendor": "Flock Safety",
+    "direction": "160",
+    "last_edited": "2025-11-06",
+    "osm_url": "https://www.openstreetmap.org/node/13284360454"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8512362,
+     39.0998104
+    ]
+   },
+   "properties": {
+    "osm_id": "13334950757",
+    "vendor": "Axis Communications",
+    "direction": "130;220;290",
+    "last_edited": "2025-12-22",
+    "osm_url": "https://www.openstreetmap.org/node/13334950757"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8498932,
+     39.1039958
+    ]
+   },
+   "properties": {
+    "osm_id": "13334967533",
+    "vendor": "unknown",
+    "direction": "150",
+    "last_edited": "2025-11-27",
+    "osm_url": "https://www.openstreetmap.org/node/13334967533"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8841627,
+     39.0810773
+    ]
+   },
+   "properties": {
+    "osm_id": "13335005357",
+    "vendor": "unknown",
+    "direction": "185",
+    "last_edited": "2025-11-27",
+    "osm_url": "https://www.openstreetmap.org/node/13335005357"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8835706,
+     39.0811771
+    ]
+   },
+   "properties": {
+    "osm_id": "13335013103",
+    "vendor": "unknown",
+    "direction": "10",
+    "last_edited": "2025-11-27",
+    "osm_url": "https://www.openstreetmap.org/node/13335013103"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8510632,
+     39.1001483
+    ]
+   },
+   "properties": {
+    "osm_id": "13396117368",
+    "vendor": "Axis Communications",
+    "direction": "5;230",
+    "last_edited": "2025-12-22",
+    "osm_url": "https://www.openstreetmap.org/node/13396117368"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8499744,
+     39.1045853
+    ]
+   },
+   "properties": {
+    "osm_id": "13396125523",
+    "vendor": "Axis Communications",
+    "direction": "30;145;75;30",
+    "last_edited": "2025-12-22",
+    "osm_url": "https://www.openstreetmap.org/node/13396125523"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8535622,
+     39.0968523
+    ]
+   },
+   "properties": {
+    "osm_id": "13396164124",
+    "vendor": "Axis Communications",
+    "direction": "355;30",
+    "last_edited": "2025-12-22",
+    "osm_url": "https://www.openstreetmap.org/node/13396164124"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8535801,
+     39.0970843
+    ]
+   },
+   "properties": {
+    "osm_id": "13396164125",
+    "vendor": "Axis Communications",
+    "direction": "270;305;5;65;100",
+    "last_edited": "2025-12-22",
+    "osm_url": "https://www.openstreetmap.org/node/13396164125"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8572087,
+     39.096224
+    ]
+   },
+   "properties": {
+    "osm_id": "13396212823",
+    "vendor": "Axis Communications",
+    "direction": "160;10;55;100;320",
+    "last_edited": "2025-12-22",
+    "osm_url": "https://www.openstreetmap.org/node/13396212823"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8593069,
+     39.0969363
+    ]
+   },
+   "properties": {
+    "osm_id": "13396243418",
+    "vendor": "Axis Communications",
+    "direction": "260;305;355;40;100;",
+    "last_edited": "2025-12-22",
+    "osm_url": "https://www.openstreetmap.org/node/13396243418"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8663914,
+     39.0940707
+    ]
+   },
+   "properties": {
+    "osm_id": "13396298722",
+    "vendor": "Axis Communications",
+    "direction": "275;320;10;45",
+    "last_edited": "2025-12-22",
+    "osm_url": "https://www.openstreetmap.org/node/13396298722"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8669393,
+     39.0939424
+    ]
+   },
+   "properties": {
+    "osm_id": "13396298723",
+    "vendor": "Axis Communications",
+    "direction": "290;40",
+    "last_edited": "2025-12-22",
+    "osm_url": "https://www.openstreetmap.org/node/13396298723"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.871968,
+     39.0919148
+    ]
+   },
+   "properties": {
+    "osm_id": "13396408138",
+    "vendor": "Axis Communications",
+    "direction": "210;170",
+    "last_edited": "2025-12-23",
+    "osm_url": "https://www.openstreetmap.org/node/13396408138"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8719872,
+     39.0913607
+    ]
+   },
+   "properties": {
+    "osm_id": "13396441002",
+    "vendor": "Axis Communications",
+    "direction": "355;35",
+    "last_edited": "2025-12-23",
+    "osm_url": "https://www.openstreetmap.org/node/13396441002"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.85697,
+     39.1445636
+    ]
+   },
+   "properties": {
+    "osm_id": "13398084301",
+    "vendor": "Flock Safety",
+    "kind": "public",
+    "zone": "traffic",
+    "direction": "112",
+    "last_edited": "2025-12-23",
+    "osm_url": "https://www.openstreetmap.org/node/13398084301"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8569704,
+     39.1445573
+    ]
+   },
+   "properties": {
+    "osm_id": "13398085601",
+    "vendor": "Flock Safety",
+    "kind": "public",
+    "zone": "traffic",
+    "direction": "116",
+    "last_edited": "2025-12-23",
+    "osm_url": "https://www.openstreetmap.org/node/13398085601"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.821527,
+     39.1492925
+    ]
+   },
+   "properties": {
+    "osm_id": "13440101601",
+    "vendor": "Flock Safety",
+    "kind": "public",
+    "zone": "traffic",
+    "direction": "236",
+    "last_edited": "2026-01-08",
+    "osm_url": "https://www.openstreetmap.org/node/13440101601"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8842595,
+     39.081007
+    ]
+   },
+   "properties": {
+    "osm_id": "13457151695",
+    "vendor": "Flock Safety",
+    "direction": "195",
+    "last_edited": "2026-01-15",
+    "osm_url": "https://www.openstreetmap.org/node/13457151695"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8846834,
+     39.0803229
+    ]
+   },
+   "properties": {
+    "osm_id": "13457151696",
+    "vendor": "Flock Safety",
+    "direction": "10",
+    "last_edited": "2026-01-15",
+    "osm_url": "https://www.openstreetmap.org/node/13457151696"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8567648,
+     39.1548261
+    ]
+   },
+   "properties": {
+    "osm_id": "13459549901",
+    "vendor": "Flock Safety",
+    "kind": "public",
+    "zone": "traffic",
+    "direction": "23",
+    "last_edited": "2026-01-16",
+    "osm_url": "https://www.openstreetmap.org/node/13459549901"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8566897,
+     39.1549169
+    ]
+   },
+   "properties": {
+    "osm_id": "13459550201",
+    "vendor": "Flock Safety",
+    "kind": "public",
+    "zone": "traffic",
+    "direction": "217",
+    "last_edited": "2026-01-16",
+    "osm_url": "https://www.openstreetmap.org/node/13459550201"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8536264,
+     39.1229621
+    ]
+   },
+   "properties": {
+    "osm_id": "13733117101",
+    "vendor": "Flock Safety",
+    "kind": "public",
+    "zone": "traffic",
+    "direction": "189",
+    "last_edited": "2026-05-16",
+    "osm_url": "https://www.openstreetmap.org/node/13733117101"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8623554,
+     39.1014947
+    ]
+   },
+   "properties": {
+    "osm_id": "13733118801",
+    "vendor": "Flock Safety",
+    "kind": "public",
+    "zone": "traffic",
+    "direction": "306",
+    "last_edited": "2026-04-15",
+    "osm_url": "https://www.openstreetmap.org/node/13733118801"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8225352,
+     39.1579838
+    ]
+   },
+   "properties": {
+    "osm_id": "14060408401",
+    "vendor": "Flock Safety",
+    "kind": "public",
+    "zone": "traffic",
+    "direction": "52",
+    "last_edited": "2026-07-30",
+    "osm_url": "https://www.openstreetmap.org/node/14060408401"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8180113,
+     39.0963177
+    ]
+   },
+   "properties": {
+    "osm_id": "14115776501",
+    "vendor": "Leonardo",
+    "kind": "public",
+    "zone": "traffic",
+    "direction": "245",
+    "last_edited": "2026-08-23",
+    "osm_url": "https://www.openstreetmap.org/node/14115776501"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8476485,
+     39.1027795
+    ]
+   },
+   "properties": {
+    "osm_id": "14121677901",
+    "vendor": "Flock Safety",
+    "kind": "public",
+    "zone": "traffic",
+    "direction": "315",
+    "last_edited": "2026-08-25",
+    "osm_url": "https://www.openstreetmap.org/node/14121677901"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8650521,
+     39.0980785
+    ]
+   },
+   "properties": {
+    "osm_id": "14124071501",
+    "vendor": "Flock Safety",
+    "kind": "public",
+    "zone": "traffic",
+    "direction": "133",
+    "last_edited": "2026-08-26",
+    "osm_url": "https://www.openstreetmap.org/node/14124071501"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8772578,
+     39.098377
+    ]
+   },
+   "properties": {
+    "osm_id": "14143089101",
+    "vendor": "Flock Safety",
+    "kind": "public",
+    "zone": "traffic",
+    "direction": "345;179",
+    "last_edited": "2026-09-02",
+    "osm_url": "https://www.openstreetmap.org/node/14143089101"
+   }
+  }
+ ]
+}
